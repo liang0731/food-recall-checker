@@ -11,7 +11,7 @@
 ## 功能
 
 - 支援上傳一個或多個電子發票載具消費明細 CSV 檔。
-- 內建預防性下架產品清單，共 401 項。
+- 內建預防性下架產品清單，共 440 項。
 - 自動比對商品名稱是否完全符合公告品項。
 - 自動忽略部分包裝或地區標記，例如 `(金馬)`、`(離)`、`(區)`、`(蔬)`。
 - 對於較泛用的品名，會額外核對發票賣方與公告業者，降低誤判。
@@ -29,12 +29,19 @@
 5. 點選「開始比對」。
 6. 檢視完全符合與疑似相似結果，必要時下載 CSV 供後續人工核對使用。
 
+## 供人直接使用
+
+- GitHub Pages：https://liang0731.github.io/food-recall-checker/
+- Cloudflare：https://food-recall-checker.ycliang.workers.dev/
+- Netlify：https://food-recall-checker.netlify.app/
+
 ## 資料來源與參考文件
 
 - 食藥署專頁：https://www.fda.gov.tw/tc/site.aspx?sid=13702&r=1895626556
 - 食藥署提供清單：https://www.fda.gov.tw/tc/site.aspx?sid=13707&r=194834473
 - 232項產品清單：[sources/232-products.pdf](sources/232-products.pdf)
-- 預防性下架產品清單：[sources/preventive-recall-products.pdf](sources/preventive-recall-products.pdf)
+- 預防性下架產品清單（115.7.9 更新，440項）：[sources/preventive-recall-products.pdf](sources/preventive-recall-products.pdf)
+- 預防性下架產品清單（115.7.8 版，401項）：[sources/preventive-recall-products-115-07-08-401.pdf](sources/preventive-recall-products-115-07-08-401.pdf)
 
 ## 本機使用
 
@@ -54,6 +61,7 @@ macOS 可使用 `open index.html`，Linux 可使用 `xdg-open index.html`，也�
 ├── README.md
 ├── sources/
 │   ├── 232-products.pdf
+│   ├── preventive-recall-products-115-07-08-401.pdf
 │   └── preventive-recall-products.pdf
 └── wrangler.jsonc
 ```

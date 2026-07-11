@@ -1,5 +1,11 @@
 # 版本異動
 
+## 2026-07-11
+
+- 更新為預防性下架產品清單 115.7.9 版本，共 440 項。
+- 保留 115.7.8 版 401 項原始 PDF，另存為 `sources/preventive-recall-products-115-07-08-401.pdf`。
+- 更新 README，新增 GitHub Pages、Cloudflare、Netlify 公開使用網址。
+
 ## 2026-07-09
 
 - 更新為預防性下架產品清單版本，共 401 項。
